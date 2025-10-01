@@ -1,0 +1,4 @@
+body { font-family: Vazirmatn, Tahoma, sans-serif; }
+.table td, .table th { vertical-align: middle; }
+.card { border-radius: 12px; }
+#message { font-weight: bold; }
